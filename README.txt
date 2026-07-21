@@ -1,301 +1,335 @@
-Hybrid Identity Lab (Active Directory + Microsoft Entra ID)
-Architecture Diagram
+# Hybrid Identity Lab (Active Directory + Microsoft Entra ID)
 
-(To be added)
+![Azure](https://img.shields.io/badge/Microsoft-Azure-0078D4?logo=microsoftazure\&logoColor=white)
 
-Eraser AI Prompt
-Create a professional Microsoft Azure Hybrid Identity architecture diagram.
+![Windows Server](https://img.shields.io/badge/Windows_Server-2022-0078D6?logo=windows\&logoColor=white)
 
-Components:
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft-Entra_ID-0078D4?logo=microsoft\&logoColor=white)
 
-- Azure Subscription
-- Resource Group (RG-Hybrid-Identity-Lab)
-- Virtual Network (10.0.0.0/16)
-- Subnet (10.0.1.0/24)
+## Architecture Diagram
 
-- Windows Server 2022 Virtual Machine
-    - Active Directory Domain Services
-    - DNS Server
-    - Domain: hybrid.lab
-    - Microsoft Entra Connect Sync
+Hybrid Identity deployment using Microsoft Azure
 
-- Windows 11 Client Virtual Machine
-    - Domain Joined (hybrid.lab)
-    - Hybrid Microsoft Entra Joined
+![Architecture](diagram.png)
 
-- Microsoft Entra ID Tenant
+---
 
-Synchronization:
+# Project Overview
 
-Active Directory
-        ↓
-Microsoft Entra Connect Sync
-        ↓
-Microsoft Entra ID
+This project demonstrates the deployment of a Hybrid Identity environment using **Microsoft Azure**, **Windows Server 2022**, **Active Directory Domain Services (AD DS)**, **Microsoft Entra ID**, and **Microsoft Entra Connect Sync**.
 
-Secure communication inside Virtual Network.
+The lab simulates a common enterprise identity infrastructure by integrating an on-premises Active Directory environment with Microsoft Entra ID.
 
-Use official Microsoft Azure architecture icons.
-Professional enterprise style.
-Blue theme.
-Project Overview
+The project follows a complete enterprise Hybrid Identity deployment workflow:
 
-This project demonstrates the deployment of a Hybrid Identity environment using Microsoft Azure, Windows Server 2022, Active Directory Domain Services, Microsoft Entra ID, and Microsoft Entra Connect Sync.
+* Azure infrastructure deployment
+* Active Directory Domain Services installation
+* DNS configuration
+* Organizational Unit creation
+* User and security group administration
+* Group Policy implementation
+* Microsoft Entra ID configuration
+* Microsoft Entra Connect Sync
+* Hybrid Microsoft Entra Join
+* Deployment validation
 
-The environment simulates a common enterprise identity infrastructure by integrating an on-premises Active Directory domain with Microsoft Entra ID.
+---
 
-The project includes user and group management, Group Policy configuration, directory synchronization, and hybrid identity integration.
+# Technologies Used
 
-Technologies Used
-Microsoft Azure
-Microsoft Entra ID
-Microsoft Entra Connect Sync
-Azure Virtual Machines
-Azure Virtual Network
-Windows Server 2022
-Windows 11 Pro
-Active Directory Domain Services (AD DS)
-DNS
-Group Policy
-Remote Desktop (RDP)
-Windows Administration
-Infrastructure
-Azure Infrastructure
-Azure Resource Group
-Azure Virtual Network
-Azure Subnet
-Windows Server 2022 VM
-Windows 11 Client VM
-Active Directory
+* Microsoft Azure
+* Microsoft Entra ID
+* Microsoft Entra Connect Sync
+* Azure Virtual Machines
+* Azure Virtual Network
+* Windows Server 2022
+* Windows 11 Pro
+* Active Directory Domain Services (AD DS)
+* DNS Server
+* Group Policy
+* Remote Desktop (RDP)
+* Windows Administration
+
+---
+
+# Infrastructure Deployment
+
+## 1. Azure Infrastructure Deployment
+
+Provisioned the Microsoft Azure infrastructure required for the Hybrid Identity environment.
 
 Configured:
 
-Active Directory Domain Services
-DNS Server
-Domain Controller
-Domain:
-hybrid.lab
-Organizational Units
-
-Created the following Organizational Units:
-
-Users
-Groups
-Servers
-Workstations
-Active Directory Users
-
-Created multiple test accounts, including:
-(tutaj popraw userow)
-John Smith
-Anna Nowak
-Michael Brown
-Security Groups
-
-Configured security groups including:
-
-IT_Admins
-HR_Users
-Sales_Users
-Group Policy Configuration
-
-Implemented security policies including:
-
-USB Storage Restriction
-
-Disabled removable storage access through Group Policy.
-
-Advanced Audit Policy
-
-Configured:
-
-Audit Logon
-Audit Logoff
-
-Verified successful event logging using Event Viewer.
-
-Microsoft Entra ID
-
-Configured:
-
-Microsoft Entra ID tenant
-Global Administrator
-Identity synchronization
-Microsoft Entra Connect Sync
-
-Configured synchronization between:
-
-Active Directory
-        ↓
-Microsoft Entra Connect Sync
-        ↓
-Microsoft Entra ID
-
-Successfully synchronized:
-
-Users
-Groups
-Hybrid Identity
-
-Configured Hybrid Identity components including:
-
-Windows client joined to Active Directory
-Microsoft Entra synchronization
-Hybrid Microsoft Entra Joined device (jeśli ukończyłeś ten etap)
-Skills Demonstrated
-Azure Infrastructure Deployment
-Azure Networking
-Active Directory Domain Services
-DNS Administration
-Organizational Units
-User & Group Administration
-Group Policy Management
-Security Auditing
-Microsoft Entra ID
-Microsoft Entra Connect Sync
-Identity Synchronization
-Hybrid Identity
-Windows Administration
-Learning Outcomes
-
-This project provided practical experience with:
-
-Deploying enterprise infrastructure in Azure
-Building an Active Directory forest
-Managing users and security groups
-Configuring Organizational Units
-Implementing Group Policy Objects
-Configuring Advanced Audit Policies
-Integrating Active Directory with Microsoft Entra ID
-Synchronizing identities using Microsoft Entra Connect Sync
-Troubleshooting authentication, DNS, and synchronization issues
-Screenshots
-Screenshot	Description
-01-resource-group-and-vm.png	Azure Resource Group and Windows Server deployment
-02-active-directory-domain-services-installation.png	Active Directory Domain Services installation
-03-organizational-unit-structure.png	Organizational Unit structure
-04-active-directory-users-created.png	Active Directory users
-05-security-groups-and-membership.png	Security groups and memberships
-06-group-policy-usb-storage-disabled.png	USB storage restriction Group Policy
-07-group-policy-security-auditing.png	Security auditing policy and Event Viewer
-08-microsoft-entra-id-overview.png	Microsoft Entra ID overview
-09-azure-ad-connect-configuration.png	Microsoft Entra Connect Sync configuration
-10-synchronized-users.png	Synchronized users in Microsoft Entra ID
-11-synchronized-groups.png	Synchronized groups in Microsoft Entra ID
-12-hybrid-azure-ad-joined-device.png	Hybrid Microsoft Entra joined Windows client
-Future Improvements
-
-Future enhancements may include:
-
-Conditional Access
-Multi-Factor Authentication (MFA)
-Privileged Identity Management (PIM)
-Administrative Units
-Dynamic Groups
-Self-Service Password Reset (SSPR)
-Microsoft Intune
-Microsoft Defender for Identity
-Microsoft Graph PowerShell automation
-Identity Lifecycle Management
-Summary
-
-This project demonstrates the deployment of a realistic Hybrid Identity environment by integrating Active Directory Domain Services with Microsoft Entra ID using Microsoft Entra Connect Sync.
-
-The lab covers Azure infrastructure deployment, Active Directory administration, Group Policy implementation, identity synchronization, and Hybrid Identity fundamentals commonly used in enterprise environments.
-
-
-# Screenshots
-
-## 1. Azure Resource Group and Virtual Machine
-
-![01-resource-group-and-vm](screenshots/01-resource-group-and-vm.png)
+* Azure Subscription
+* Resource Group
+* Virtual Network
+* Subnet
+* Windows Server 2022 Virtual Machine
+* Windows 11 Client Virtual Machine
 
 ---
 
 ## 2. Active Directory Domain Services Installation
 
-![02-active-directory-domain-services-installation](screenshots/02-active-directory-domain-services-installation.png)
+Installed and configured Active Directory Domain Services on the Windows Server virtual machine.
+
+Configured:
+
+* Active Directory Domain Services
+* DNS Server
+* Domain Controller
+* Forest
+* Domain: **hybrid.lab**
+
+---
+
+## 3. Organizational Unit Configuration
+
+Created an Organizational Unit structure following common enterprise administration practices.
+
+Configured:
+
+* Users
+* Groups
+* Servers
+* Workstations
+
+---
+
+## 4. User and Security Group Administration
+
+Created multiple Active Directory test accounts including:
+
+* John Smith
+* Emily Davis
+* Michael Brown
+* Sarah Johnson
+
+Configured security groups including:
+
+* IT_Admins
+* HR_Users
+* Sales_Users
+
+---
+
+## 5. Group Policy Configuration
+
+Implemented Group Policy Objects (GPOs) to improve endpoint security and auditing.
+
+Configured:
+
+### USB Storage Restriction
+
+Disabled removable storage access using Group Policy.
+
+### Advanced Audit Policy
+
+Configured:
+
+* Audit Logon
+* Audit Logoff
+
+Validated successful security auditing using Event Viewer.
+
+---
+
+## 6. Microsoft Entra ID Configuration
+
+Configured Microsoft Entra ID for Hybrid Identity integration.
+
+Configured:
+
+* Microsoft Entra ID Tenant
+* Global Administrator
+* Identity synchronization
+
+---
+
+## 7. Microsoft Entra Connect Sync
+
+Configured Microsoft Entra Connect Sync to synchronize identities between Active Directory and Microsoft Entra ID.
+
+Synchronization flow:
+
+```text
+Active Directory
+        ↓
+Microsoft Entra Connect Sync
+        ↓
+Microsoft Entra ID
+```
+
+Successfully synchronized:
+
+* Users
+* Security Groups
+
+---
+
+## 8. Hybrid Microsoft Entra Join
+
+Configured Hybrid Identity for Windows client devices.
+
+Validated:
+
+* Active Directory domain join
+* Microsoft Entra synchronization
+* Hybrid Microsoft Entra Joined device
+
+---
+
+## 9. Deployment Verification
+
+Verified successful deployment.
+
+Confirmed the operation of:
+
+* Azure Resource Group
+* Virtual Network
+* Windows Server Domain Controller
+* DNS Server
+* Active Directory Domain Services
+* Organizational Units
+* Active Directory Users
+* Security Groups
+* Microsoft Entra Connect Sync
+* Microsoft Entra ID synchronization
+* Hybrid Microsoft Entra Joined Windows client
+
+---
+
+# Skills Demonstrated
+
+* Microsoft Azure administration
+* Azure networking
+* Windows Server administration
+* Active Directory Domain Services
+* DNS administration
+* Organizational Unit management
+* User and Group administration
+* Group Policy management
+* Security auditing
+* Microsoft Entra ID
+* Microsoft Entra Connect Sync
+* Hybrid Identity
+* Identity synchronization
+* Enterprise troubleshooting
+
+---
+
+# Learning Outcomes
+
+During this project I gained practical experience with:
+
+* deploying enterprise infrastructure in Microsoft Azure
+* building an Active Directory forest
+* configuring Organizational Units
+* managing Active Directory users and security groups
+* implementing Group Policy Objects
+* configuring Advanced Audit Policies
+* integrating Active Directory with Microsoft Entra ID
+* synchronizing identities using Microsoft Entra Connect Sync
+* validating Hybrid Microsoft Entra Joined devices
+* troubleshooting authentication, DNS, and synchronization issues
+
+---
+
+# Screenshots
+
+## 1. Azure Resource Group and Virtual Machines
+
+![Azure Infrastructure](Screenshots/01-resource-group-and-vm.png)
+
+---
+
+## 2. Active Directory Domain Services Installation
+
+![AD DS Installation](Screenshots/02-active-directory-domain-services-installation.png)
 
 ---
 
 ## 3. Organizational Unit Structure
 
-![03-organizational-unit-structure](screenshots/03-organizational-unit-structure.png)
+![Organizational Units](Screenshots/03-organizational-unit-structure.png)
 
 ---
 
 ## 4. Active Directory Users
 
-![04-active-directory-users-created](screenshots/04-active-directory-users-created.png)
+![Active Directory Users](Screenshots/04-active-directory-users-created.png)
 
 ---
 
 ## 5. Security Groups
 
-![05-security-groups-and-membership](screenshots/05-security-groups-and-membership.png)
+![Security Groups](Screenshots/05-security-groups-and-membership.png)
 
 ---
 
-## 6. Group Policy – USB Storage Disabled
+## 6. Group Policy – USB Storage Restriction
 
-![06-group-policy-usb-storage-disabled](screenshots/06-group-policy-usb-storage-disabled.png)
+![USB Storage Restriction](Screenshots/06-group-policy-usb-storage-disabled.png)
 
 ---
 
-## 7. Group Policy – Security Auditing
+## 7. Group Policy – Advanced Audit Policy
 
-![07-group-policy-security-auditing](screenshots/07-group-policy-security-auditing.png)
+![Advanced Audit Policy](Screenshots/07-group-policy-security-auditing.png)
 
 ---
 
 ## 8. Microsoft Entra ID Overview
 
-![08-microsoft-entra-id-overview](screenshots/08-microsoft-entra-id-overview.png)
+![Microsoft Entra ID](Screenshots/08-microsoft-entra-id-overview.png)
 
 ---
 
-## 9. Microsoft Entra Connect Configuration
+## 9. Microsoft Entra Connect Sync Configuration
 
-![09-azure-ad-connect-configuration](screenshots/09-azure-ad-connect-configuration.png)
+![Microsoft Entra Connect Sync](Screenshots/09-azure-ad-connect-configuration.png)
 
 ---
 
 ## 10. Synchronized Users
 
-![10-synchronized-users](screenshots/10-synchronized-users.png)
+![Synchronized Users](Screenshots/10-synchronized-users.png)
 
 ---
 
-## 11. Synchronized Groups
+## 11. Synchronized Security Groups
 
-![11-synchronized-groups](screenshots/11-synchronized-groups.png)
+![Synchronized Groups](Screenshots/11-synchronized-groups.png)
 
 ---
 
 ## 12. Hybrid Microsoft Entra Joined Device
 
-![12-hybrid-azure-ad-joined-device](screenshots/12-hybrid-azure-ad-joined-device.png)
+![Hybrid Microsoft Entra Joined](Screenshots/12-hybrid-azure-ad-joined-device.png)
 
+---
 
+# Future Improvements
 
+Possible future enhancements include:
 
-Hybrid-Identity-Lab/
-│
-├── README.md
-│
-├── screenshots/
-│   ├── 01-resource-group-and-vm.png
-│   ├── 02-active-directory-domain-services-installation.png
-│   ├── 03-organizational-unit-structure.png
-│   ├── 04-active-directory-users-created.png
-│   ├── 05-security-groups-and-membership.png
-│   ├── 06-group-policy-usb-storage-disabled.png
-│   ├── 07-group-policy-security-auditing.png
-│   ├── 08-microsoft-entra-id-overview.png
-│   ├── 09-azure-ad-connect-configuration.png
-│   ├── 10-synchronized-users.png
-│   ├── 11-synchronized-groups.png
-│   └── 12-hybrid-azure-ad-joined-device.png
-│
-└── architecture/
-    └── hybrid-identity-diagram.png
+* Conditional Access
+* Multi-Factor Authentication (MFA)
+* Privileged Identity Management (PIM)
+* Administrative Units
+* Dynamic Groups
+* Self-Service Password Reset (SSPR)
+* Microsoft Intune integration
+* Microsoft Defender for Identity
+* Microsoft Graph PowerShell automation
+* Identity Lifecycle Management
+
+---
+
+# Summary
+
+This project demonstrates the deployment of a complete Hybrid Identity environment using Microsoft Azure, Active Directory Domain Services, Microsoft Entra ID, and Microsoft Entra Connect Sync.
+
+The lab covers Azure infrastructure deployment, Active Directory administration, Organizational Unit management, Group Policy implementation, directory synchronization, Hybrid Microsoft Entra Join, deployment validation, and enterprise identity management fundamentals.
+
+The project provides practical experience with enterprise Hybrid Identity solutions commonly deployed in production environments and establishes a solid foundation for more advanced Microsoft identity, security, and cloud administration scenarios.
