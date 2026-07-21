@@ -239,73 +239,73 @@ During this project I gained practical experience with:
 
 ## 1. Azure Resource Group and Virtual Machines
 
-![Azure Infrastructure](Screenshots/01-resource-group-and-vm.png)
+![Azure Infrastructure](screenshots/01-resource-group-and-vm.png)
 
 ---
 
 ## 2. Active Directory Domain Services Installation
 
-![AD DS Installation](Screenshots/02-active-directory-domain-services-installation.png)
+![AD DS Installation](screenshots/02-active-directory-domain-services-installation.png)
 
 ---
 
 ## 3. Organizational Unit Structure
 
-![Organizational Units](Screenshots/03-organizational-unit-structure.png)
+![Organizational Units](screenshots/03-organizational-unit-structure.png)
 
 ---
 
 ## 4. Active Directory Users
 
-![Active Directory Users](Screenshots/04-active-directory-users-created.png)
+![Active Directory Users](screenshots/04-active-directory-users-created.png)
 
 ---
 
 ## 5. Security Groups
 
-![Security Groups](Screenshots/05-security-groups-and-membership.png)
+![Security Groups](screenshots/05-security-groups-and-membership.png)
 
 ---
 
 ## 6. Group Policy – USB Storage Restriction
 
-![USB Storage Restriction](Screenshots/06-group-policy-usb-storage-disabled.png)
+![USB Storage Restriction](screenshots/06-group-policy-usb-storage-disabled.png)
 
 ---
 
 ## 7. Group Policy – Advanced Audit Policy
 
-![Advanced Audit Policy](Screenshots/07-group-policy-security-auditing.png)
+![Advanced Audit Policy](screenshots/07-group-policy-security-auditing.png)
 
 ---
 
 ## 8. Microsoft Entra ID Overview
 
-![Microsoft Entra ID](Screenshots/08-microsoft-entra-id-overview.png)
+![Microsoft Entra ID](screenshots/08-microsoft-entra-id-overview.png)
 
 ---
 
 ## 9. Microsoft Entra Connect Sync Configuration
 
-![Microsoft Entra Connect Sync](Screenshots/09-azure-ad-connect-configuration.png)
+![Microsoft Entra Connect Sync](screenshots/09-azure-ad-connect-configuration.png)
 
 ---
 
 ## 10. Synchronized Users
 
-![Synchronized Users](Screenshots/10-synchronized-users.png)
+![Synchronized Users](screenshots/10-synchronized-users.png)
 
 ---
 
 ## 11. Synchronized Security Groups
 
-![Synchronized Groups](Screenshots/11-synchronized-groups.png)
+![Synchronized Groups](screenshots/11-synchronized-groups.png)
 
 ---
 
 ## 12. Hybrid Microsoft Entra Joined Device
 
-![Hybrid Microsoft Entra Joined](Screenshots/12-hybrid-azure-ad-joined-device.png)
+![Hybrid Microsoft Entra Joined](screenshots/12-hybrid-azure-ad-joined-device.png)
 
 ---
 
